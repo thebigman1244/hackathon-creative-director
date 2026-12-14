@@ -1,0 +1,19 @@
+# Motion and compositing
+
+Apply this section to shots that need compositing or graphic animation. For a photographed sequence use shot selection, performance, camera continuity and editing; do not add layers merely to exercise a renderer. Use an available precision editor or code renderer when needed. Check access before choosing After Effects, Remotion, animated SVG, Rive or Lottie. For simple masked layers use [local assembly](local.md). Prove one representative frame and one real-time move before committing. Two stills do not validate the movement between them.
+
+Where a shot requires compositing, separate its actual elements: environment, clean background, occlusion masks, subject, real UI, plotted data, type or brand mark. Keep vectors live through final rasterization at peak footprint. Verify fonts and alpha edges. Grade photography separately. Use clean plates behind masks, inspect exposed edges and match shadow contact. Use true camera geometry for perspective changes. Limit depth offsets to plausible travel with overscan. Avoid fake zooms, rubbery warps and generative morphs.
+
+For each significant move, identify what changed and what the viewer should notice. Set keys in frames against the shot's actual timing. Give graphic reveals a brief transition and a settled reading interval; adjust by distance and playback rather than repeating a standard frame count. Pointer input follows [interaction capture](interaction.md), not graphic easing presets. Do not stretch a cursor move to match a music phrase. Keep other motion quiet while a control is targeted or a value is read.
+
+Stagger only to communicate order. Do not repeat the same entrance on each fact. If focus stays put, keep its anchor still and update only the changed evidence. Match an edge, gesture or plotted position across a cut. Preserve direction and eye position. Let the main proof run continuously where possible. Use changes of crop to reveal evidence, not to make every shot move.
+
+## Data as evidence
+
+Choose the relationship the viewer must understand: location, time, sequence, distribution, difference, ranking or another supported relationship. Use a baseline, threshold, anomaly or recommendation only when the actual product and evidence contain it. A map does not need to inherit the story structure of an energy dashboard.
+
+Generate plots from checked data outside generative media. For a linear axis map y to bottom − (value − min)/(max − min) × plot height. Handle constant domains explicitly. Use real elapsed time for x, break lines at missing samples, and preserve scales across comparisons. For length-encoded bars use a meaningful zero baseline; choose other scientific axis bounds and transforms explicitly rather than applying that rule to every plot. State units, interval, scale, baseline definition where relevant, and source. Match displayed rounding to the data. Test extrema and the highlighted point against source rows.
+
+Reveal an existing path with a mask only when that correctly communicates the underlying relationship; do not fabricate intermediate measurements. A final label on a still-growing bar can contradict its geometry. Hold labels until geometry settles or reveal the correct mark and label together. Never ask a video model to draw exact UI, labels or values.
+
+For an editable time-series scaffold run `python scripts/plot.py readings.csv kW 42 trace.svg` with actual unit and verified constant baseline in place of the example. Supply CSV columns `seconds,value` in strictly increasing order. Insert an empty value at each known gap. Use only when straight connections between observations are appropriate. Its neutral typography and fixed dimensions are scaffolding, not a finished visual direction. Apply the selected type and semantic color roles, fit the real labels, style the trace and indexed sample IDs, and add source and baseline definition before rendering. Preserve its checked data geometry.

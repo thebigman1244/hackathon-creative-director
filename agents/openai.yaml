@@ -1,0 +1,15 @@
+interface:
+  display_name: Hackathon Creative Director
+  short_description: Direct original films and demos with real product proof
+  default_prompt: Use $hackathon-creative-director to direct a distinctive hackathon
+    film around a specific situation and a verified product result. Study the supplied
+    references, test a short moving sequence, and inspect the exported film.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
